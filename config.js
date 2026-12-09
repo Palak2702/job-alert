@@ -1,4 +1,6 @@
 // Role keywords matched against job titles (word match, case-insensitive)
+export const MAX_AGE_DAYS = 10;
+
 export const TITLE_KEYWORDS = [
   "software engineer", "software developer", "software development engineer", "sde",
   "full stack", "fullstack", "web developer", "backend developer",
