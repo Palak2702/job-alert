@@ -1,1 +1,37 @@
-{}
+{
+  "Accenture": [],
+  "LTIMindtree": [],
+  "L&T Technology Services": [],
+  "TCS": [],
+  "Wipro": [],
+  "Infosys": [],
+  "Tech Mahindra": [],
+  "Capgemini": [],
+  "Nagarro": [],
+  "Deloitte": [
+    "https://www.deloitte.com/in/en/alliances/aws.html?icid=top_aws"
+  ],
+  "EXL": [],
+  "Oracle": [],
+  "Adobe": [],
+  "Amazon": [],
+  "Cisco": [],
+  "Dell": [],
+  "Salesforce": [],
+  "Razorpay": [],
+  "Zerodha": [],
+  "Postman": [
+    "https://www.postman.com/category/devops"
+  ],
+  "Groww": [],
+  "Freshworks": [],
+  "Zoho": [],
+  "Flipkart": [],
+  "Paytm": [],
+  "Multiplier": [],
+  "Incubyte": [],
+  "Softsensor.ai": [],
+  "Sarv": [],
+  "Dotsquares": [],
+  "Collegedunia": []
+}
